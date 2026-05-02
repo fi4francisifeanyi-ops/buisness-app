@@ -43,7 +43,7 @@ if st.sidebar.button("Add Expenses"):
         st.success("Expense added")
 
 # ---------------- ADD SALE ----------------
-if st.sidebar.button("Debug:button clicked"):
+if st.sidebar.button("Add sale"):
 
     client_name = client_name.strip()
 
